@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-labelledby="footer-title footer-desc">
+  <title id="footer-title">Explore. Develop. Grow.</title>
+  <desc id="footer-desc">Built with curiosity and consistency.</desc>
+
+  <defs>
+    <linearGradient id="footer-bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="50%" stop-color="#111720"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+    <linearGradient id="footer-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#22D3EE" stop-opacity="0.85"/>
+      <stop offset="70%" stop-color="#06B6D4" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background container -->
+  <rect x="1" y="1" width="1198" height="118" rx="12" ry="12" fill="url(#footer-bg)" stroke="#30363D" stroke-width="1.2"/>
+
+  <!-- Top subtle cyan gradient line -->
+  <rect x="120" y="1" width="960" height="2" rx="1" fill="url(#footer-accent)"/>
+
+  <!-- Minimal corner ticks -->
+  <path d="M 22 30 L 22 18 L 34 18" fill="none" stroke="#22D3EE" stroke-width="1.2" stroke-opacity="0.45"/>
+  <path d="M 1178 30 L 1178 18 L 1166 18" fill="none" stroke="#22D3EE" stroke-width="1.2" stroke-opacity="0.45"/>
+  <path d="M 22 90 L 22 102 L 34 102" fill="none" stroke="#22D3EE" stroke-width="1.2" stroke-opacity="0.45"/>
+  <path d="M 1178 90 L 1178 102 L 1166 102" fill="none" stroke="#22D3EE" stroke-width="1.2" stroke-opacity="0.45"/>
+
+  <!-- Subtle decorative side lines -->
+  <line x1="250" y1="52" x2="365" y2="52" stroke="#30363D" stroke-width="1"/>
+  <line x1="835" y1="52" x2="950" y2="52" stroke="#30363D" stroke-width="1"/>
+  <circle cx="365" cy="52" r="2.5" fill="#22D3EE" fill-opacity="0.7"/>
+  <circle cx="835" cy="52" r="2.5" fill="#22D3EE" fill-opacity="0.7"/>
+
+  <!-- Primary footer text -->
+  <text x="600" y="57" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" font-weight="700" letter-spacing="4" fill="#F0F6FC">
+    EXPLORE<tspan fill="#22D3EE">.</tspan> DEVELOP<tspan fill="#22D3EE">.</tspan> GROW<tspan fill="#22D3EE">.</tspan>
+  </text>
+
+  <!-- Secondary footer text -->
+  <text x="600" y="84" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" letter-spacing="0.4" fill="#8B949E">
+    Built with curiosity and consistency.
+  </text>
+</svg>
