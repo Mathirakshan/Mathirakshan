@@ -4,109 +4,125 @@
 
   <defs>
     <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0D1117"/>
-      <stop offset="60%" stop-color="#0F151E"/>
-      <stop offset="100%" stop-color="#161B22"/>
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="50%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#13162A"/>
     </linearGradient>
-
-    <radialGradient id="ambient-glow" cx="85%" cy="25%" r="55%">
-      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.14"/>
-      <stop offset="50%" stop-color="#06B6D4" stop-opacity="0.05"/>
+    <radialGradient id="glow-cyan" cx="82%" cy="22%" r="52%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.22"/>
+      <stop offset="45%" stop-color="#06B6D4" stop-opacity="0.08"/>
       <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
     </radialGradient>
-
-    <radialGradient id="ambient-glow-left" cx="10%" cy="90%" r="40%">
-      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.08"/>
+    <radialGradient id="glow-violet" cx="92%" cy="82%" r="48%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.20"/>
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.07"/>
       <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
     </radialGradient>
-
-    <linearGradient id="cyan-line" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
-      <stop offset="25%" stop-color="#22D3EE" stop-opacity="0.95"/>
-      <stop offset="75%" stop-color="#06B6D4" stop-opacity="0.7"/>
-      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
+    <radialGradient id="glow-emerald" cx="12%" cy="88%" r="38%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="aurora-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#22D3EE" stop-opacity="0.95"/>
+      <stop offset="52%" stop-color="#38BDF8" stop-opacity="1"/>
+      <stop offset="80%" stop-color="#A78BFA" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
     </linearGradient>
-
+    <linearGradient id="border-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#30363D" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.45"/>
+    </linearGradient>
     <linearGradient id="name-grad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#F0F6FC"/>
-      <stop offset="65%" stop-color="#F0F6FC"/>
-      <stop offset="100%" stop-color="#22D3EE"/>
+      <stop offset="45%" stop-color="#E0F2FE"/>
+      <stop offset="78%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
     </linearGradient>
-
+    <linearGradient id="pill-border" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.8"/>
+    </linearGradient>
     <pattern id="tech-grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#30363D" stroke-width="0.6" stroke-opacity="0.45"/>
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#334155" stroke-width="0.6" stroke-opacity="0.42"/>
     </pattern>
-
     <linearGradient id="grid-fade" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.08"/>
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.06"/>
       <stop offset="50%" stop-color="#ffffff" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.62"/>
     </linearGradient>
     <mask id="grid-mask">
       <rect x="0" y="0" width="1200" height="350" fill="url(#grid-fade)"/>
     </mask>
-
-    <linearGradient id="circuit-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0.1"/>
+    <linearGradient id="circuit-cyan-violet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.32"/>
+    </linearGradient>
+    <linearGradient id="circuit-emerald-cyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.3"/>
     </linearGradient>
   </defs>
 
-  <rect x="1" y="1" width="1198" height="348" rx="14" ry="14" fill="url(#bg-grad)" stroke="#30363D" stroke-width="1.5"/>
-  <rect x="2" y="2" width="1196" height="346" rx="13" ry="13" fill="url(#ambient-glow)"/>
-  <rect x="2" y="2" width="1196" height="346" rx="13" ry="13" fill="url(#ambient-glow-left)"/>
+  <rect x="1" y="1" width="1198" height="348" rx="14" ry="14" fill="url(#bg-grad)" stroke="url(#border-grad)" stroke-width="1.5"/>
+  <rect x="2" y="2" width="1196" height="346" rx="13" ry="13" fill="url(#glow-cyan)"/>
+  <rect x="2" y="2" width="1196" height="346" rx="13" ry="13" fill="url(#glow-violet)"/>
+  <rect x="2" y="2" width="1196" height="346" rx="13" ry="13" fill="url(#glow-emerald)"/>
 
   <g mask="url(#grid-mask)">
     <rect x="2" y="2" width="1196" height="346" rx="13" ry="13" fill="url(#tech-grid)"/>
   </g>
 
-  <rect x="80" y="1" width="1040" height="2.5" rx="1.25" fill="url(#cyan-line)"/>
+  <rect x="60" y="1" width="1080" height="3" rx="1.5" fill="url(#aurora-line)"/>
 
-  <path d="M 24 44 L 24 24 L 44 24" fill="none" stroke="#22D3EE" stroke-width="1.5" stroke-opacity="0.55" stroke-linecap="square"/>
-  <path d="M 1176 44 L 1176 24 L 1156 24" fill="none" stroke="#22D3EE" stroke-width="1.5" stroke-opacity="0.35" stroke-linecap="square"/>
-  <path d="M 24 306 L 24 326 L 44 326" fill="none" stroke="#22D3EE" stroke-width="1.5" stroke-opacity="0.35" stroke-linecap="square"/>
-  <path d="M 1176 306 L 1176 326 L 1156 326" fill="none" stroke="#22D3EE" stroke-width="1.5" stroke-opacity="0.55" stroke-linecap="square"/>
+  <path d="M 24 44 L 24 24 L 44 24" fill="none" stroke="#22D3EE" stroke-width="1.6" stroke-opacity="0.7" stroke-linecap="square"/>
+  <path d="M 1176 44 L 1176 24 L 1156 24" fill="none" stroke="#A78BFA" stroke-width="1.6" stroke-opacity="0.6" stroke-linecap="square"/>
+  <path d="M 24 306 L 24 326 L 44 326" fill="none" stroke="#34D399" stroke-width="1.6" stroke-opacity="0.6" stroke-linecap="square"/>
+  <path d="M 1176 306 L 1176 326 L 1156 326" fill="none" stroke="#818CF8" stroke-width="1.6" stroke-opacity="0.7" stroke-linecap="square"/>
 
-  <g fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.85">
-    <path d="M 860 95 L 945 95 L 975 125 L 1100 125" stroke="url(#circuit-grad)" stroke-width="1.4"/>
-    <path d="M 825 165 L 920 165 L 945 190 L 1065 190 L 1090 165 L 1140 165" stroke="#22D3EE" stroke-width="1.2" stroke-opacity="0.38"/>
-    <path d="M 890 235 L 970 235 L 1005 200 L 1005 140 L 1035 110 L 1135 110" stroke="#06B6D4" stroke-width="1.1" stroke-opacity="0.32"/>
-    <path d="M 935 268 L 1045 268 L 1075 238 L 1135 238" stroke="url(#circuit-grad)" stroke-width="1.2"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.92">
+    <path d="M 855 92 L 945 92 L 975 122 L 1105 122" stroke="url(#circuit-cyan-violet)" stroke-width="1.5"/>
+    <path d="M 820 165 L 915 165 L 942 192 L 1068 192 L 1094 166 L 1142 166" stroke="#38BDF8" stroke-width="1.3" stroke-opacity="0.45"/>
+    <path d="M 885 238 L 970 238 L 1005 203 L 1005 138 L 1035 108 L 1138 108" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.45"/>
+    <path d="M 932 272 L 1045 272 L 1076 241 L 1138 241" stroke="url(#circuit-emerald-cyan)" stroke-width="1.3"/>
 
-    <circle cx="860" cy="95" r="3.5" fill="#0D1117" stroke="#22D3EE" stroke-width="1.5"/>
-    <circle cx="1100" cy="125" r="3.5" fill="#22D3EE" stroke="none"/>
-    <circle cx="825" cy="165" r="3" fill="#0D1117" stroke="#06B6D4" stroke-width="1.4"/>
-    <circle cx="1005" cy="190" r="4" fill="#0D1117" stroke="#22D3EE" stroke-width="1.5"/>
-    <circle cx="1135" cy="110" r="2.5" fill="#22D3EE" fill-opacity="0.6" stroke="none"/>
-    <circle cx="890" cy="235" r="3" fill="#0D1117" stroke="#22D3EE" stroke-width="1.3"/>
-    <circle cx="935" cy="268" r="2.5" fill="#06B6D4" fill-opacity="0.7" stroke="none"/>
-    <circle cx="1135" cy="238" r="3" fill="#0D1117" stroke="#22D3EE" stroke-width="1.4"/>
+    <circle cx="855" cy="92" r="3.5" fill="#0D1117" stroke="#22D3EE" stroke-width="1.6"/>
+    <circle cx="1105" cy="122" r="3.5" fill="#A78BFA"/>
+    <circle cx="820" cy="165" r="3.2" fill="#0D1117" stroke="#38BDF8" stroke-width="1.5"/>
+    <circle cx="1005" cy="192" r="4" fill="#0D1117" stroke="#22D3EE" stroke-width="1.6"/>
+    <circle cx="1138" cy="108" r="2.8" fill="#818CF8" fill-opacity="0.85"/>
+    <circle cx="885" cy="238" r="3.2" fill="#0D1117" stroke="#34D399" stroke-width="1.5"/>
+    <circle cx="932" cy="272" r="2.8" fill="#34D399" fill-opacity="0.85"/>
+    <circle cx="1138" cy="241" r="3.2" fill="#0D1117" stroke="#22D3EE" stroke-width="1.5"/>
 
-    <rect x="920" y="138" width="160" height="86" rx="8" fill="#161B22" fill-opacity="0.72" stroke="#30363D" stroke-width="1"/>
-    <circle cx="936" cy="153" r="3" fill="#30363D"/>
-    <circle cx="947" cy="153" r="3" fill="#30363D"/>
-    <circle cx="958" cy="153" r="3" fill="#22D3EE" fill-opacity="0.8"/>
-    <line x1="920" y1="164" x2="1080" y2="164" stroke="#30363D" stroke-width="0.8"/>
+    <rect x="908" y="135" width="186" height="92" rx="10" fill="#131926" fill-opacity="0.86" stroke="url(#border-grad)" stroke-width="1.1"/>
+    <circle cx="925" cy="151" r="3.4" fill="#F43F5E"/>
+    <circle cx="937" cy="151" r="3.4" fill="#FBBF24"/>
+    <circle cx="949" cy="151" r="3.4" fill="#34D399"/>
+    <text x="1080" y="154" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#64748B">bash</text>
+    <line x1="908" y1="163" x2="1094" y2="163" stroke="#30363D" stroke-width="0.9"/>
 
-    <text x="935" y="184" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#8B949E">
-      <tspan fill="#22D3EE">$</tspan> stack --primary
+    <text x="924" y="184" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" fill="#CBD5E1">
+      <tspan fill="#34D399">$</tspan> stack <tspan fill="#38BDF8">--core</tspan>
     </text>
-    <text x="935" y="201" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#C9D1D9">
-      java • react • node
+    <text x="924" y="201" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.8" fill="#E2E8F0">
+      <tspan fill="#FBBF24">java</tspan> <tspan fill="#64748B">•</tspan> <tspan fill="#22D3EE">react</tspan> <tspan fill="#64748B">•</tspan> <tspan fill="#34D399">node</tspan>
     </text>
-    <text x="935" y="216" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#22D3EE">
-      status: building_
+    <text x="924" y="217" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.8" fill="#A78BFA">
+      status: <tspan fill="#34D399">building_</tspan>
     </text>
   </g>
 
   <g transform="translate(72, 48)">
-    <circle cx="6" cy="0" r="4" fill="#22D3EE"/>
-    <text x="19" y="4" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" letter-spacing="1.6" fill="#8B949E">
-      MATHIRAKSHAN // DEV_PROFILE
+    <circle cx="6" cy="0" r="4.2" fill="#34D399"/>
+    <text x="19" y="4" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" letter-spacing="1.6" fill="#94A3B8">
+      MATHIRAKSHAN <tspan fill="#22D3EE">//</tspan> <tspan fill="#CBD5E1">DEV_WORKSPACE</tspan>
     </text>
   </g>
 
-  <line x1="72" y1="68" x2="430" y2="68" stroke="#30363D" stroke-width="1"/>
+  <line x1="72" y1="68" x2="430" y2="68" stroke="url(#aurora-line)" stroke-width="1" opacity="0.6"/>
 
   <text x="72" y="114" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="18" font-weight="600" letter-spacing="3.5" fill="#22D3EE">
     HELLO, WORLD.
@@ -116,20 +132,20 @@
     I'M MATHIRAKSHAN.
   </text>
 
-  <rect x="665" y="138" width="4" height="40" rx="2" fill="#22D3EE" opacity="0.9"/>
+  <rect x="665" y="138" width="4.5" height="40" rx="2.25" fill="#A78BFA" opacity="0.95"/>
 
   <text x="72" y="226" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#F0F6FC">
     Full Stack Developer
   </text>
 
-  <text x="72" y="258" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15.5" letter-spacing="0.4" fill="#C9D1D9">
-    Java <tspan fill="#22D3EE">•</tspan> React.js <tspan fill="#22D3EE">•</tspan> Node.js <tspan fill="#22D3EE">•</tspan> MySQL <tspan fill="#22D3EE">•</tspan> DSA
+  <text x="72" y="258" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15.5" letter-spacing="0.4" fill="#CBD5E1">
+    <tspan fill="#FBBF24">Java</tspan> <tspan fill="#475569">•</tspan> <tspan fill="#22D3EE">React.js</tspan> <tspan fill="#475569">•</tspan> <tspan fill="#34D399">Node.js</tspan> <tspan fill="#475569">•</tspan> <tspan fill="#38BDF8">MySQL</tspan> <tspan fill="#475569">•</tspan> <tspan fill="#A78BFA">DSA</tspan>
   </text>
 
   <g transform="translate(72, 286)">
-    <rect x="0" y="0" width="268" height="30" rx="15" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-    <text x="134" y="19.5" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="500" letter-spacing="1.2" fill="#22D3EE">
-      Explore • Develop • Grow
+    <rect x="0" y="0" width="276" height="32" rx="16" fill="#131926" stroke="url(#pill-border)" stroke-width="1.2"/>
+    <text x="138" y="20.5" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="600" letter-spacing="1.2" fill="#E0F2FE">
+      <tspan fill="#22D3EE">Explore</tspan> • <tspan fill="#38BDF8">Develop</tspan> • <tspan fill="#A78BFA">Grow</tspan>
     </text>
   </g>
 </svg>

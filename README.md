@@ -10,7 +10,9 @@ Building practical web applications and strengthening my problem-solving skills 
 
 **`Explore • Develop • Grow`**
 
----
+<p align="center">
+  <img src="./assets/divider.svg" alt="" width="100%" />
+</p>
 
 ## About Me
 
@@ -20,7 +22,9 @@ Building practical web applications and strengthening my problem-solving skills 
 - Exploring backend engineering and modern database systems as part of my continuous learning journey.
 - Preparing for **software development internships and full-stack engineering opportunities**.
 
----
+<p align="center">
+  <img src="./assets/divider.svg" alt="" width="100%" />
+</p>
 
 ## Technical Skills
 
@@ -119,7 +123,9 @@ Building practical web applications and strengthening my problem-solving skills 
   </tr>
 </table>
 
----
+<p align="center">
+  <img src="./assets/divider.svg" alt="" width="100%" />
+</p>
 
 ## Featured Projects
 
@@ -160,7 +166,9 @@ Multilingual, voice-first healthcare instruction assistant supporting English, T
 **Tech:** `React.js` · `Vite` · `TypeScript` · `Tailwind CSS` · `Express.js` · `Gemini AI` · `Sarvam Voice` · `Docker`  
 **Link:** [View Repository →](https://github.com/Mathirakshan/Chitthi-Your-AI-Powered-Healthcare-Companion)
 
----
+<p align="center">
+  <img src="./assets/divider.svg" alt="" width="100%" />
+</p>
 
 ## Data Structures & Algorithms
 
@@ -168,7 +176,7 @@ Practicing problem-solving with **Java** and strengthening my understanding of d
 
 <p align="center">
   <a href="https://leetcode.com/u/Mathirakshan/">
-    <img src="https://leetcard.jacoblin.cool/Mathirakshan?theme=dark&font=JetBrains_Mono&border=1&radius=12&colors=0D1117,161B22,F0F6FC,8B949E,22D3EE,06B6D4,38BDF8" alt="Mathirakshan's LeetCode statistics card" />
+    <img src="https://leetcard.jacoblin.cool/Mathirakshan?theme=dark&font=JetBrains_Mono&border=1&radius=12&colors=0D1117,161B22,F0F6FC,94A3B8,34D399,FBBF24,F43F5E,22D3EE" alt="Mathirakshan's LeetCode statistics card" />
   </a>
 </p>
 
@@ -178,7 +186,9 @@ Practicing problem-solving with **Java** and strengthening my understanding of d
 
 [View My LeetCode Profile →](https://leetcode.com/u/Mathirakshan/)
 
----
+<p align="center">
+  <img src="./assets/divider.svg" alt="" width="100%" />
+</p>
 
 ## GitHub Activity
 
@@ -192,23 +202,35 @@ Practicing problem-solving with **Java** and strengthening my understanding of d
 
 > <sub>Fallback: [View my GitHub contributions directly →](https://github.com/Mathirakshan)</sub>
 
----
+<p align="center">
+  <img src="./assets/divider.svg" alt="" width="100%" />
+</p>
 
 ## Connect With Me
 
 <p align="center">
-  <a href="https://mathirakshan.vercel.app"><strong>Portfolio</strong></a>
-  &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://github.com/Mathirakshan"><strong>GitHub</strong></a>
-  &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/mathirakshan-s26042007"><strong>LinkedIn</strong></a>
-  &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://leetcode.com/u/Mathirakshan/"><strong>LeetCode</strong></a>
-  &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="mailto:ms.mathirakshan@gmail.com"><strong>Email</strong></a>
+  <a href="https://mathirakshan.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-06B6D4?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/Mathirakshan">
+    <img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/mathirakshan-s26042007">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="https://leetcode.com/u/Mathirakshan/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+  </a>
+  &nbsp;
+  <a href="mailto:ms.mathirakshan@gmail.com">
+    <img src="https://img.shields.io/badge/Email-E11D48?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
 </p>
 
----
+<br/>
 
 <p align="center">
   <img src="./assets/footer.svg" alt="Explore. Develop. Grow. Built with curiosity and consistency." width="100%" />
